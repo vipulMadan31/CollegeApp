@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h3>Instructors</h3>
+    <ul>
+        <li th:each="inst : ${instructors}"
+            th:text="${inst}">
+        </li>
+    </ul>
+
+    <h3>Instructor Details</h3>
+    <ul>
+        <li th:each="detail : ${instructorDetails}"
+            th:text="${detail}">
+        </li>
+    </ul>
+
+</body>
+</html>
